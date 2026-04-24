@@ -1,0 +1,14 @@
+/* ── App Layout ──────────────────────────────────────────────── */
+.main-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  height: calc(100vh - 64px);
+}
+
+/* Responsive: stack on mobile */
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+  }
+}

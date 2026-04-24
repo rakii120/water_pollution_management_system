@@ -1,0 +1,43 @@
+.insights-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  animation: fadeIn 0.5s ease both;
+}
+
+.insight-group {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.insight-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.insight-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.insight-item {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  padding: 8px 12px;
+  background: rgba(148, 163, 184, 0.04);
+  border-radius: var(--radius-sm);
+  border-left: 2px solid var(--border-color);
+  animation: slideInUp 0.4s ease both;
+  transition: all var(--transition-base);
+}
+
+.insight-item:hover {
+  background: rgba(148, 163, 184, 0.08);
+  border-left-color: var(--accent-primary);
+}

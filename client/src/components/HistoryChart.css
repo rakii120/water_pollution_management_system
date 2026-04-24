@@ -1,0 +1,45 @@
+.history-chart {
+  animation: fadeIn 0.5s ease both;
+}
+
+.chart-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: var(--space-md);
+}
+
+.chart-tab {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  transition: all var(--transition-base);
+}
+
+.chart-tab:hover {
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+}
+
+.chart-tab.active {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  background: var(--accent-glow);
+}
+
+.chart-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-sm);
+}
+
+.chart-empty {
+  text-align: center;
+  padding: var(--space-2xl);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
